@@ -47,7 +47,7 @@ If your current domain registrar overcharges for `dublincityhandball.com`:
 ## Updating Fixtures & Results
 
 1. **Manual edits (easiest for Celtic Cup & newly announced fixtures):** Edit `data/fixtures.json` directly in GitHub's web editor and commit to `main` — the site redeploys automatically in ~30 seconds.
-2. **Weekly automated Senior League sync:** `.github/workflows/sync-fixtures.yml` runs every Monday morning (07:00 UTC) and can also be triggered manually from the **Actions** tab.
+2. **Weekly automated OHI sync (every Tuesday):** `.github/workflows/sync-fixtures.yml` runs automatically every **Tuesday at 07:00 UTC** (and can also be triggered manually anytime from the **Actions** tab). It fetches the latest OHI Senior League fixtures, results, and standings from GameDay, commits any changes to `data/fixtures.json`, and automatically redeploys GitHub Pages.
 
 ## Local Preview
 

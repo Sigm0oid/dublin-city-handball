@@ -280,9 +280,9 @@ h1, h2, h3, h4 {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(105deg, rgba(5, 19, 46, 0.92) 0%, rgba(7, 29, 71, 0.72) 48%, rgba(5, 19, 46, 0.42) 100%),
-    linear-gradient(to top, rgba(5, 19, 46, 0.94) 0%, rgba(5, 19, 46, 0.18) 55%, rgba(5, 19, 46, 0.42) 100%),
-    url("assets/images/hero-team.jpg") center 32% / cover no-repeat;
+    linear-gradient(102deg, rgba(5, 19, 46, 0.9) 0%, rgba(7, 29, 71, 0.66) 46%, rgba(5, 19, 46, 0.22) 100%),
+    linear-gradient(to top, rgba(5, 19, 46, 0.9) 0%, rgba(5, 19, 46, 0.16) 52%, rgba(5, 19, 46, 0.34) 100%),
+    url("assets/images/ig-mens-champions.jpg") center 28% / cover no-repeat;
   transform: scale(1.01);
 }
 
