@@ -6,8 +6,8 @@ A fast, zero-cost (`$0/month`) static website for **Dublin City Handball Club**,
 
 - **Club & Squad Showcase**: Men's Senior, Women's Senior, DCH Academy (ages 9–12), club timeline, community photos, and player voices.
 - **Training Information**:
-  - **Tuesdays & Thursdays at 7:00 PM** — Seville Pl, North Wall, Dublin, `D01 KN73` (St. Laurence O'Toole's Recreation Centre)
-  - **Wednesdays at 7:00 PM** — 1 Commons St, North Wall, Dublin, `D01 Y048`
+  - **Tuesdays & Thursdays at 7:00 PM** — St. Laurence O'Toole Recreation Centre, Mariners Port (Off Sheriff St), Dublin 1, `D01 PD89` ([Google Maps](https://maps.app.goo.gl/ekSeGpg2u1uW7Dk16))
+  - **Wednesdays at 7:00 PM** — Sheriff Youth Club, Commons St, Dublin 1, `D01 W897` ([Google Maps](https://maps.app.goo.gl/RxPCHpEZcPCXT3QX8))
   - One-click Google Maps directions & copyable Eircodes.
 - **Match Centre (Fixtures, Results & Standings)**:
   - Grouped by season (`2026/27`, `2025/26`, `2024/25`, `2023/24`)
