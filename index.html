@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dublin City Handball (DCH) — Olympic Handball Club in Dublin 1</title>
+  <meta
+    name="description"
+    content="Dublin City Handball Club (DCH) — Men's & Women's Senior Olympic Handball and Youth Academy in Dublin 1. Training Tue, Wed & Thu at 7 PM. Fixtures, results, and how to join."
+  />
+  <meta property="og:title" content="Dublin City Handball (DCH)" />
+  <meta
+    property="og:description"
+    content="Multinational Olympic Handball club in Dublin 1. Men's & Women's Senior teams, Youth Academy, training schedule, and OHI Senior League & Celtic Cup fixtures."
+  />
+  <meta property="og:image" content="assets/images/hero-team.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="assets/images/crest.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#top" aria-label="Dublin City Handball home">
+        <img
+          src="assets/images/logo.png"
+          alt="Dublin City Handball logo"
+          class="brand-logo"
+          width="172"
+          height="77"
+        />
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#teams">Teams</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#fixtures">Fixtures &amp; Results</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          class="icon-social"
+          href="https://www.instagram.com/dublincityhandball"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Dublin City Handball on Instagram"
+          title="Instagram"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a
+          class="icon-social"
+          href="https://www.facebook.com/DublinCityHandball"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Dublin City Handball on Facebook"
+          title="Facebook"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </a>
+        <a class="btn btn-navy btn-sm" href="#training">Join Training</a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Founded 2013 &bull; North Wall, Dublin 1</span>
+          <h1>
+            Olympic Handball in the <span class="accent">Heart of Dublin</span>
+          </h1>
+          <p class="hero-lead">
+            Dublin City Handball (DCH) is a competitive, multinational community club bringing
+            fast-paced Olympic Handball to Dublin 1—with Senior Men&rsquo;s, Senior Women&rsquo;s,
+            and Youth Academy squads welcoming players of all backgrounds.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-gold" href="#training">Come to Training</a>
+            <a class="btn btn-ghost-light" href="#fixtures">Fixtures &amp; Results</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>2026</strong>
+              <span>Celtic Cup Men&rsquo;s Gold &amp; Women&rsquo;s Silver</span>
+            </div>
+            <div class="hero-stat">
+              <strong>3&times; / Week</strong>
+              <span>Tue, Wed &amp; Thu at 7 PM in Dublin 1</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Est. 2013</strong>
+              <span>Non-profit community sports club</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Next Fixtures Strip -->
+    <section class="next-fixtures-bar" aria-label="Next upcoming fixtures">
+      <div class="container next-fixtures-inner">
+        <div class="next-label">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Next Fixtures</span>
+        </div>
+        <div class="next-cards" id="next-fixtures-strip">
+          <div class="next-chip">Loading upcoming DCH fixtures&hellip;</div>
+        </div>
+        <a class="btn btn-gold btn-sm" href="#fixtures">Full Schedule</a>
+      </div>
+    </section>
+
+    <!-- Teams Presentation -->
+    <section class="section" id="teams">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Our Squads</span>
+          <h2 class="section-title">One Club, Three Pathways</h2>
+          <p class="section-subtitle">
+            Whether you grew up playing handball across Europe or are stepping onto the court
+            for the first time in Ireland, there is a place for you in yellow and navy.
+          </p>
+        </div>
+
+        <div class="teams-grid">
+          <article class="team-card">
+            <div class="team-media">
+              <img
+                src="assets/images/squad-photo.jpg"
+                alt="Dublin City Handball Men's and Women's Senior teams together on court"
+                loading="lazy"
+              />
+              <span class="team-badge">Senior Men</span>
+            </div>
+            <div class="team-body">
+              <h3>Men&rsquo;s Senior Team</h3>
+              <p>
+                Competing at the top tier of Irish handball since 2013, our Men&rsquo;s squad
+                combines relentless defensive intensity with quick-transition counterattacks across
+                domestic and cross-border competitions.
+              </p>
+              <ul class="team-highlights">
+                <li><span class="dot"></span>2025/26 Celtic Cup Champions (Gold)</li>
+                <li><span class="dot"></span>OHI Senior League Runners-Up (2024/25 &amp; 2025/26)</li>
+                <li><span class="dot"></span>2023/24 Celtic Cup Silver Medallists</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-media">
+              <img
+                src="assets/images/action-match.jpg"
+                alt="Dublin City Handball Women's Senior match action"
+                loading="lazy"
+              />
+              <span class="team-badge">Senior Women</span>
+            </div>
+            <div class="team-body">
+              <h3>Women&rsquo;s Senior Team</h3>
+              <p>
+                Launched in 2016 and now a perennial contender in both Ireland and Scotland, our
+                Women&rsquo;s squad is built on tight team spirit, disciplined play, and an
+                inclusive international locker room.
+              </p>
+              <ul class="team-highlights">
+                <li><span class="dot"></span>Back-to-back Celtic Cup Silver (2024/25 &amp; 2025/26)</li>
+                <li><span class="dot"></span>OHI Senior League Runners-Up (2024/25 &amp; 2025/26)</li>
+                <li><span class="dot"></span>Competing in OHI Senior League since 2016/17</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-media">
+              <img
+                src="assets/images/academy.jpg"
+                alt="Dublin City Handball Academy youth handball session"
+                loading="lazy"
+              />
+              <span class="team-badge">Ages 9–12</span>
+            </div>
+            <div class="team-body">
+              <h3>DCH Academy</h3>
+              <p>
+                Established in 2019 in partnership with the North East Inner City (NEIC) Initiative
+                and Olympic Handball Ireland, introducing boys and girls aged 9–12 to teamwork,
+                agility, and the joy of handball.
+              </p>
+              <ul class="team-highlights">
+                <li><span class="dot"></span>Open to boys &amp; girls aged 9 to 12</li>
+                <li><span class="dot"></span>Sport &amp; Education community partnership (NEIC)</li>
+                <li><span class="dot"></span>Fun, fundamentals-first coaching environment</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Schedule & Venues -->
+    <section class="section section-dark" id="training">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Training Schedule</span>
+          <h2 class="section-title">Train With Us in Dublin 1</h2>
+          <p class="section-subtitle">
+            We train three evenings every week in the North Wall area—just minutes from Connolly
+            Station and the Luas Red Line. New players are always welcome!
+          </p>
+        </div>
+
+        <div class="training-grid">
+          <div class="schedule-cards">
+            <!-- Venue 1: Tue & Thu -->
+            <article class="venue-card">
+              <div class="venue-top">
+                <div class="day-pills">
+                  <span class="day-pill">Tuesday</span>
+                  <span class="day-pill">Thursday</span>
+                </div>
+                <div class="time-pill">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  7:00 PM (19:00)
+                </div>
+              </div>
+              <h3>Seville Place Sports Hall</h3>
+              <p class="venue-address">
+                Seville Pl, North Wall, Dublin, <strong>D01 KN73</strong>
+                <br />
+                <span>(St. Laurence O&rsquo;Toole&rsquo;s Recreation Centre)</span>
+              </p>
+              <div class="venue-actions">
+                <a
+                  class="btn btn-gold btn-sm"
+                  href="https://www.google.com/maps/search/?api=1&query=Seville+Pl%2C+North+Wall%2C+Dublin%2C+D01+KN73"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Google Maps
+                </a>
+                <button class="eircode-btn" type="button" data-copy="D01 KN73">
+                  Copy Eircode: D01 KN73
+                </button>
+              </div>
+            </article>
+
+            <!-- Venue 2: Wed -->
+            <article class="venue-card">
+              <div class="venue-top">
+                <div class="day-pills">
+                  <span class="day-pill">Wednesday</span>
+                </div>
+                <div class="time-pill">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  7:00 PM (19:00)
+                </div>
+              </div>
+              <h3>Commons Street Hall</h3>
+              <p class="venue-address">
+                1 Commons St, North Wall, Dublin, <strong>D01 Y048</strong>
+              </p>
+              <div class="venue-actions">
+                <a
+                  class="btn btn-gold btn-sm"
+                  href="https://www.google.com/maps/search/?api=1&query=1+Commons+St%2C+North+Wall%2C+Dublin%2C+D01+Y048"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Google Maps
+                </a>
+                <button class="eircode-btn" type="button" data-copy="D01 Y048">
+                  Copy Eircode: D01 Y048
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- New Player Info Card -->
+          <aside class="training-info-panel">
+            <div>
+              <h3>Your Weekly Court Rhythm</h3>
+              <p>
+                Whether you&rsquo;re an experienced player moving to Dublin or completely new to
+                Olympic Handball, drop us a quick message before your first session so we can
+                welcome you at the door.
+              </p>
+              <div class="week-strip" aria-label="Weekly training days">
+                <div class="week-day">Mon</div>
+                <div class="week-day active">Tue<span>7 PM</span></div>
+                <div class="week-day active">Wed<span>7 PM</span></div>
+                <div class="week-day active">Thu<span>7 PM</span></div>
+                <div class="week-day">Fri</div>
+                <div class="week-day">Sat</div>
+                <div class="week-day">Sun</div>
+              </div>
+            </div>
+
+            <ul class="checklist">
+              <li>
+                <span class="check" aria-hidden="true">&#10003;</span>
+                <span><strong>What to bring:</strong> Non-marking indoor court shoes, comfortable sports kit, and a water bottle. Handballs are provided.</span>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">&#10003;</span>
+                <span><strong>All levels welcome:</strong> Mixed-nationality squad with players from Ireland, Europe, South America, and beyond.</span>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">&#10003;</span>
+                <span><strong>Easy transit:</strong> Both North Wall halls are a short walk from Connolly DART/Rail and Mayor Square / Bus&aacute;ras Luas stops.</span>
+              </li>
+            </ul>
+
+            <div class="venue-actions">
+              <a
+                class="btn btn-navy btn-sm"
+                href="https://www.instagram.com/dublincityhandball"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                DM us on Instagram
+              </a>
+              <a
+                class="btn btn-outline btn-sm"
+                href="mailto:dublincityhandball@gmail.com?subject=Joining%20DCH%20Training"
+              >
+                Email the Club
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fixtures & Results Hub -->
+    <section class="section section-alt" id="fixtures">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Match Centre</span>
+          <h2 class="section-title">Fixtures, Results &amp; Standings</h2>
+          <p class="section-subtitle">
+            Browse upcoming DCH fixtures, past match results, league tables, and Celtic Cup
+            honours grouped by season—sourced directly from Olympic Handball Ireland.
+          </p>
+        </div>
+
+        <div class="hub-shell">
+          <div class="hub-controls">
+            <div class="control-row">
+              <div class="pill-group" id="season-pills" role="tablist" aria-label="Select season">
+                <!-- Populated dynamically by app.js -->
+              </div>
+
+              <div class="filter-selects">
+                <label class="sr-only" for="filter-competition">Competition</label>
+                <select class="filter-select" id="filter-competition" aria-label="Filter by competition">
+                  <option value="all">All Competitions</option>
+                  <option value="senior-league">OHI Senior League</option>
+                  <option value="celtic-cup">Celtic Cup</option>
+                </select>
+
+                <label class="sr-only" for="filter-team">Team</label>
+                <select class="filter-select" id="filter-team" aria-label="Filter by team">
+                  <option value="all">Men&rsquo;s &amp; Women&rsquo;s</option>
+                  <option value="men">Men&rsquo;s Senior</option>
+                  <option value="women">Women&rsquo;s Senior</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="season-banner">
+            <div>
+              <h3 id="season-heading">Season 2026/27</h3>
+              <p id="season-summary">Loading season details&hellip;</p>
+            </div>
+            <div class="view-tabs" id="view-tabs" role="tablist" aria-label="Match centre view">
+              <button class="view-tab active" type="button" data-view="all">All Matches</button>
+              <button class="view-tab" type="button" data-view="upcoming">Upcoming</button>
+              <button class="view-tab" type="button" data-view="results">Results</button>
+              <button class="view-tab" type="button" data-view="standings">Tables &amp; Honours</button>
+            </div>
+          </div>
+
+          <div class="hub-body" id="hub-content">
+            <div class="empty-state">Loading fixtures and results&hellip;</div>
+          </div>
+
+          <div class="hub-footer">
+            <div>
+              <strong>Official Sources of Truth:</strong>
+              <span id="last-updated-label">Synced from Olympic Handball Ireland</span>
+            </div>
+            <div class="source-links">
+              <a
+                href="https://www.olympichandball.org/olympic-handball-senior-league"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                OHI Senior League
+              </a>
+              <a
+                href="https://www.olympichandball.org/celtic-cup"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                OHI Celtic Cup
+              </a>
+              <a
+                href="https://websites.mygameday.app/comp_info.cgi?c=0-13008-0-663271-0&a=FIXTURE"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                MyGameDay Men&rsquo;s
+              </a>
+              <a
+                href="https://websites.mygameday.app/comp_info.cgi?a=FIXTURE&c=0-13008-0-663270-0"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                MyGameDay Women&rsquo;s
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Club Story & Community -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Our Story</span>
+          <h2 class="section-title">More Than a Team &mdash; One Big Family</h2>
+          <p class="section-subtitle">
+            Founded in 2013 as a non-profit association, Dublin City Handball brings together
+            players from all over the world while investing in youth sport in Dublin&rsquo;s North
+            East Inner City.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2012 / 2013</div>
+              <h4>Born in Dublin 1</h4>
+              <p>
+                Growing out of the multi-time national champion DCU Olympic Handball Club, Dublin
+                City Handball was established on Sheriff Street as Dublin city&rsquo;s dedicated
+                handball club.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2015</div>
+              <h4>Rebuilding Together</h4>
+              <p>
+                Under Chair Nacho Ortega, the club regrouped during a tough spell with low player
+                numbers—laying stronger foundations for the future.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2016 / 2017</div>
+              <h4>Women&rsquo;s Team Launch &amp; First Silverware</h4>
+              <p>
+                DCH launched its first-ever Women&rsquo;s Senior squad, re-entered both leagues as
+                an independent club, and lifted its first silverware as Dublin City Handball.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2019</div>
+              <h4>Dublin City Handball Academy</h4>
+              <p>
+                Launched the DCH Academy for boys and girls aged 9–12, uniting sport and education
+                with community partners like the North East Inner City Initiative (NEIC).
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2025 / 2026</div>
+              <h4>Celtic Cup Gold &amp; Silver</h4>
+              <p>
+                At the 2026 Celtic Cup Finals in the National Basketball Arena, DCH Men won Gold
+                against Dublin International while DCH Women captured back-to-back Silver medals.
+              </p>
+            </div>
+          </div>
+
+          <div class="photo-mosaic">
+            <figure class="wide">
+              <img
+                src="assets/images/community-1.jpg"
+                alt="Dublin City Handball supporters and players at a match"
+                loading="lazy"
+              />
+            </figure>
+            <figure>
+              <img
+                src="assets/images/community-2.jpg"
+                alt="Dublin City Handball team huddle on court"
+                loading="lazy"
+              />
+            </figure>
+            <figure>
+              <img
+                src="assets/images/social-club.jpg"
+                alt="Dublin City Handball club social evening"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <div class="quotes-grid">
+          <blockquote class="quote-card">
+            <p>
+              &ldquo;The team spirit at DCH is something special—competitive on court every week,
+              and a genuine community off the court.&rdquo;
+            </p>
+            <div class="quote-author">Danijel Jakovljevic</div>
+            <div class="quote-role">DCH Player &amp; Coach</div>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>
+              &ldquo;Moving to Dublin from Argentina in 2018, joining DCH gave me my first friends
+              in the city—and the unforgettable memory of playing our Women&rsquo;s team&rsquo;s
+              first final.&rdquo;
+            </p>
+            <div class="quote-author">Brenda</div>
+            <div class="quote-role">Women&rsquo;s Senior Squad</div>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>
+              &ldquo;A truly multinational club where everyone looks out for each other, from
+              intense Tuesday night drills to post-match socials.&rdquo;
+            </p>
+            <div class="quote-author">Marie</div>
+            <div class="quote-role">Dublin City Handball</div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect, Socials & Sponsorship -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="connect-card">
+          <div>
+            <span class="section-kicker" style="color: var(--gold-500);">Follow &amp; Connect</span>
+            <h2>Follow DCH Matchdays &amp; Join the Club</h2>
+            <p>
+              Get weekly training updates, matchday photos, and tournament livestreams on
+              Instagram and Facebook—or reach out about joining a squad or sponsoring Dublin City
+              Handball.
+            </p>
+          </div>
+
+          <div class="social-cards">
+            <a
+              class="social-tile"
+              href="https://www.instagram.com/dublincityhandball"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <div>
+                <strong>Instagram</strong>
+                <span>@dublincityhandball</span>
+              </div>
+            </a>
+
+            <a
+              class="social-tile"
+              href="https://www.facebook.com/DublinCityHandball"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--gold-500)" aria-hidden="true">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+              </svg>
+              <div>
+                <strong>Facebook</strong>
+                <span>DublinCityHandball</span>
+              </div>
+            </a>
+
+            <a
+              class="social-tile"
+              href="mailto:dublincityhandball@gmail.com"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <div>
+                <strong>Email Us</strong>
+                <span>dublincityhandball@gmail.com</span>
+              </div>
+            </a>
+
+            <a
+              class="social-tile"
+              href="https://dublincityhandball.myspreadshop.ie/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+              <div>
+                <strong>Club Shop</strong>
+                <span>Official DCH Merch</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-pill">
+            <img src="assets/images/logo.png" alt="Dublin City Handball" />
+          </div>
+          <p style="margin: 0; font-size: 0.88rem; max-width: 300px;">
+            Dublin City Handball Club (DCH) &mdash; Non-profit Olympic Handball association
+            serving Dublin 1 since 2013.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Club</h4>
+          <ul>
+            <li><a href="#teams">Senior &amp; Academy Squads</a></li>
+            <li><a href="#training">Training Times &amp; Venues</a></li>
+            <li><a href="#fixtures">Fixtures &amp; Results</a></li>
+            <li><a href="#story">Club History</a></li>
+            <li><a href="mailto:dublincityhandball@gmail.com?subject=Sponsoring%20Dublin%20City%20Handball">Sponsor DCH</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Socials &amp; Shop</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/dublincityhandball" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.facebook.com/DublinCityHandball" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.youtube.com/@dublincityhandball" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/company/dublin-city-handball" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://dublincityhandball.myspreadshop.ie/" target="_blank" rel="noopener noreferrer">Spreadshop Merch</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Partners &amp; Leagues</h4>
+          <ul>
+            <li><a href="https://www.olympichandball.org/" target="_blank" rel="noopener noreferrer">Olympic Handball Ireland</a></li>
+            <li><a href="https://www.olympichandball.org/olympic-handball-senior-league" target="_blank" rel="noopener noreferrer">OHI Senior League</a></li>
+            <li><a href="https://www.olympichandball.org/celtic-cup" target="_blank" rel="noopener noreferrer">Celtic Cup</a></li>
+            <li><a href="https://www.neic.ie/" target="_blank" rel="noopener noreferrer">NEIC Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Dublin City Handball Club. All rights reserved.</span>
+        <span>North Wall, Dublin 1 &bull; D01 KN73 &amp; D01 Y048</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
