@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from datetime import datetime, timezone
@@ -55,9 +56,21 @@ TEAM_NAME_MAP = {
 
 
 def fetch_html(url: str) -> str:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    try:
+        res = subprocess.run(
+            ["curl", "-fsSL", "--max-time", "25", url],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        return res.stdout
+    except (FileNotFoundError, subprocess.CalledProcessError) as curl_err:
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except Exception as url_err:
+            raise RuntimeError(f"curl failed ({curl_err}); urllib failed ({url_err})") from url_err
 
 
 def decode_next_flight(html: str) -> str:
